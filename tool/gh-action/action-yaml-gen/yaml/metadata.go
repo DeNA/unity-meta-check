@@ -37,7 +37,7 @@ func BuildMetadata() GHActionsMetadata {
 			},
 			BoolInputDef{
 				name:         "ignore_submodules_and_nested",
-				desc:         "Ignore git submodules and nesting repositories (note: this is RECOMMENDED but not enabled by default because it can cause to miss problems in submodules or nesting repositories)",
+				desc:         "Ignore git submodules and nesting repositories (note: this is RECOMMENDED but not enabled by default because it can miss problems in submodules or nesting repositories)",
 				defaultValue: false,
 			},
 			StringInputDef{
@@ -123,7 +123,7 @@ type GHActionsMetadata struct {
 
 	// Inputs is Input parameters allow you to specify data that the action expects to use during runtime.
 	// GitHub stores input parameters as environment variables. Input ids with uppercase letters are converted to lowercase during runtime.
-	// We recommended using lowercase input ids.
+	// We recommend using lowercase input ids.
 	// SEE: https://docs.github.com/en/actions/creating-actions/metadata-syntax-for-github-actions#inputs
 	Inputs []InputDef
 

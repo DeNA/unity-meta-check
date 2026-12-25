@@ -72,14 +72,14 @@ EXAMPLE USAGES WITH OTHER TOOLS
 		var ignoreFilePath string
 		flags.BoolVar(&opts.Version, "version", false, "print version")
 		flags.StringVar(&ignoreFilePath, "ignore-file", "", "path to .meta-check-ignore")
-		flags.BoolVar(&upmPkg, "upm-package", false, "check as UPM package (same meaning of -unity-project-sub-dir)")
+		flags.BoolVar(&upmPkg, "upm-package", false, "check as UPM package (same meaning as -unity-project-sub-dir)")
 		flags.BoolVar(&unityProj, "unity-project", false, "check as Unity project")
 		flags.BoolVar(&unityProjSubDir, "unity-project-sub-dir", false, "check as sub directory of Unity project")
 		flags.BoolVar(&silent, "silent", false, "set log level to WARN (default INFO)")
 		flags.BoolVar(&debug, "debug", false, "set log level to DEBUG (default INFO)")
 		flags.BoolVar(&noIgnoreCase, "no-ignore-case", false, "treat case of file paths")
 		flags.BoolVar(&opts.IgnoreDangling, "ignore-dangling", false, "ignore dangling .meta")
-		flags.BoolVar(&ignoreSubmodulesAndNested, "ignore-submodules", false, "ignore git submodules and nesting repositories (this is RECOMMENDED but not enabled by default because it can cause to miss problems in submodules or nesting repositories)")
+		flags.BoolVar(&ignoreSubmodulesAndNested, "ignore-submodules", false, "ignore git submodules and nesting repositories (this is RECOMMENDED but not enabled by default because it can miss problems in submodules or nesting repositories)")
 		flags.SetOutput(procInout.Stderr)
 
 		if err := flags.Parse(args); err != nil {
