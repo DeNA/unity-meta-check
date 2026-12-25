@@ -45,8 +45,8 @@ func Main(args []string, procInout cli.ProcessInout, env cli.Env) cli.ExitStatus
 
 	// XXX: Avoid errors like "detected dubious ownership in repository at '...'".
 	// 	    The file owner of files in opts.Env.Workspace is user outside the container, but git is run by root in the container.
-	// 	    Therefore, a wrong owner seem from git in a container. So git throw the error.
-	// 	    This code trust all repositories in both the container and mounted volumes. It justified by the 2 assumptions:
+	// 	    Therefore, git sees a wrong owner in a container. So git throws the error.
+	// 	    This code trusts all repositories in both the container and mounted volumes. It is justified by the 2 assumptions:
 	//
 	//        1) No evil repositories in the container. It is unity-meta-check's responsibility.
 	//        2) No evil repositories in mounted volumes. It is user's responsibility.

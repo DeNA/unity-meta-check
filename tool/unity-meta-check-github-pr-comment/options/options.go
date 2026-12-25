@@ -81,7 +81,7 @@ TEMPLATE FILE FORMAT EXAMPLE
 		l10n.WriteTemplateExample(indentWriter)
 		_, _ = fmt.Fprint(indentWriter, `
 
-then the output become:
+then the output becomes:
 
 `)
 		_ = markdown.WriteMarkdown(&checker.CheckResult{

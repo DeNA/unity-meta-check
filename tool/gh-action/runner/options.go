@@ -100,7 +100,7 @@ func NewValidateFunc(
 			} else if eventPayload.PullRequest != nil {
 				pullNumber = eventPayload.PullRequest.Number
 			} else {
-				return nil, fmt.Errorf("pull request comment can work only if triggered by pull request events or specified pr_comment_pull_number, but neither satisfied")
+				return nil, fmt.Errorf("pull request comment can work only if triggered by pull request events or specified pr_comment_pull_number, but neither is satisfied")
 			}
 
 			var tmpl *l10n.Template

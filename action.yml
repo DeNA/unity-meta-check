@@ -32,7 +32,7 @@ inputs:
     default: "false"
 
   "ignore_submodules_and_nested":
-    description: "Ignore git submodules and nesting repositories (note: this is RECOMMENDED but not enabled by default because it can cause to miss problems in submodules or nesting repositories)"
+    description: "Ignore git submodules and nesting repositories (note: this is RECOMMENDED but not enabled by default because it can miss problems in submodules or nesting repositories)"
     required: false
     default: "false"
 

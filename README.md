@@ -214,7 +214,7 @@ OPTIONS
   -ignore-dangling
         ignore dangling .meta
   -ignore-submodules
-        ignore git submodules and nesting repositories (this is RECOMMENDED but not enabled by default because it can cause to miss problems in submodules or nesting repositories)
+        ignore git submodules and nesting repositories (this is RECOMMENDED but not enabled by default because it can miss problems in submodules or nesting repositories)
   -no-ignore-case
         treat case of file paths
   -silent
@@ -224,7 +224,7 @@ OPTIONS
   -unity-project-sub-dir
         check as sub directory of Unity project
   -upm-package
-        check as UPM package (same meaning of -unity-project-sub-dir)
+        check as UPM package (same meaning as -unity-project-sub-dir)
   -version
         print version
 
@@ -416,7 +416,7 @@ TEMPLATE FILE FORMAT EXAMPLE
     "status_dangling": "Not removed"
   }
 
-  then the output become:
+  then the output becomes:
 
   No missing/dangling .meta found. Perfect!
 
